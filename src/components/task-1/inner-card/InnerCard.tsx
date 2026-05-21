@@ -1,7 +1,7 @@
 "use client"
 
 import { InnerCardProps } from "./InnerCard.types";
-import Text from "../text";
+import Text from "../../text";
 import { useState } from "react";
 
 const InnerCard = ({ color, properties }: { color: string, properties: InnerCardProps[] }) => {

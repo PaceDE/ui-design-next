@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "motion/react";
-import Text from "../text";
+import Text from "../../text";
 import { OuterCardProps } from "./OuterCard.types";
 
 const OuterCard = ({ color, properties }: { color: string, properties: OuterCardProps }) => {

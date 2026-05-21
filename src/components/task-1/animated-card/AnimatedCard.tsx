@@ -1,3 +1,5 @@
+"use client";
+
 import { easeOut, motion, spring } from "motion/react";
 import InnerCard from "../inner-card";
 import OuterCard from "../outer-card";
@@ -29,7 +31,7 @@ const AnimatedCard = ({ color, outerCardProperties, innerCardProperties }: Anima
 
     return (
         <motion.div
-            className="relative"
+            className="relative w-148"
             initial="rest"
             animate="rest"
             whileHover={!!innerCardProperties ? "hover" : undefined}

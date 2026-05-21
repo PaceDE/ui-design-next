@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import localFont from "next/font/local";
-
 import "./globals.css";
+
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -31,7 +31,9 @@ export default function RootLayout({
       lang="en"
       className={`${outfit.variable} ${nohemi.className} h-full`}
     >
-      <body className="h-full flex flex-col bg-white">{children}</body>
+      <body className="w-max h-full flex flex-col bg-white px-20 py-5">
+        {children}
+      </body>
     </html>
   );
 }
