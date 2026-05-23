@@ -18,7 +18,6 @@ const InnerCard = ({ color, properties }: { color: string, properties: InnerCard
     }
 
     const { text, textWidth, textStyle, ImageComponent } = properties[current];
-    console.log(`Color: ${color}, properties: ${text} ${textWidth} ${textStyle}`)
 
 
     return (
